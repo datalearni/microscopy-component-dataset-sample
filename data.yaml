@@ -1,0 +1,22 @@
+# Anonymous preview subset: 32 images, 16 classes, 2 images per class.
+# Single-split preview; not intended as a benchmark dataset.
+path: .
+val: images
+nc: 16
+names:
+  0: BS_Fibres
+  1: CH_oilpipeline
+  2: DH_Needlesofcalciumoxalate
+  3: DS_ConjoinedLactiferousDuct
+  4: GZ_squareshapedsclereid
+  5: JHP_branchedsclereid
+  6: HQ_Phloemfibres
+  7: JBX_acicularcal
+  8: QL_rounde
+  9: QM_calcium
+  10: SFC_fragmen
+  11: SG_prismaticcal
+  12: SW_stellatehair
+  13: TBC_rounded
+  14: TBC_seta
+  15: TR_conch

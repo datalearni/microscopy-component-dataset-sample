@@ -1,0 +1,732 @@
+{
+  "info": {
+    "description": "Anonymous preview subset: 32 images (2 per class, 16 classes) for detection/demonstration. Bounding boxes only; see annotations/labelme for polygons."
+  },
+  "licenses": [],
+  "categories": [
+    {
+      "id": 0,
+      "name": "BS_Fibres",
+      "supercategory": "none"
+    },
+    {
+      "id": 1,
+      "name": "CH_oilpipeline",
+      "supercategory": "none"
+    },
+    {
+      "id": 2,
+      "name": "DH_Needlesofcalciumoxalate",
+      "supercategory": "none"
+    },
+    {
+      "id": 3,
+      "name": "DS_ConjoinedLactiferousDuct",
+      "supercategory": "none"
+    },
+    {
+      "id": 4,
+      "name": "GZ_squareshapedsclereid",
+      "supercategory": "none"
+    },
+    {
+      "id": 5,
+      "name": "JHP_branchedsclereid",
+      "supercategory": "none"
+    },
+    {
+      "id": 6,
+      "name": "HQ_Phloemfibres",
+      "supercategory": "none"
+    },
+    {
+      "id": 7,
+      "name": "JBX_acicularcal",
+      "supercategory": "none"
+    },
+    {
+      "id": 8,
+      "name": "QL_rounde",
+      "supercategory": "none"
+    },
+    {
+      "id": 9,
+      "name": "QM_calcium",
+      "supercategory": "none"
+    },
+    {
+      "id": 10,
+      "name": "SFC_fragmen",
+      "supercategory": "none"
+    },
+    {
+      "id": 11,
+      "name": "SG_prismaticcal",
+      "supercategory": "none"
+    },
+    {
+      "id": 12,
+      "name": "SW_stellatehair",
+      "supercategory": "none"
+    },
+    {
+      "id": 13,
+      "name": "TBC_rounded",
+      "supercategory": "none"
+    },
+    {
+      "id": 14,
+      "name": "TBC_seta",
+      "supercategory": "none"
+    },
+    {
+      "id": 15,
+      "name": "TR_conch",
+      "supercategory": "none"
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "file_name": "images/sample_01.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 2,
+      "file_name": "images/sample_02.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 3,
+      "file_name": "images/sample_03.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 4,
+      "file_name": "images/sample_04.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 5,
+      "file_name": "images/sample_05.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 6,
+      "file_name": "images/sample_06.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 7,
+      "file_name": "images/sample_07.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 8,
+      "file_name": "images/sample_08.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 9,
+      "file_name": "images/sample_09.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 10,
+      "file_name": "images/sample_10.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 11,
+      "file_name": "images/sample_11.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 12,
+      "file_name": "images/sample_12.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 13,
+      "file_name": "images/sample_13.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 14,
+      "file_name": "images/sample_14.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 15,
+      "file_name": "images/sample_15.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 16,
+      "file_name": "images/sample_16.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 17,
+      "file_name": "images/sample_17.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 18,
+      "file_name": "images/sample_18.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 19,
+      "file_name": "images/sample_19.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 20,
+      "file_name": "images/sample_20.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 21,
+      "file_name": "images/sample_21.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 22,
+      "file_name": "images/sample_22.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 23,
+      "file_name": "images/sample_23.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 24,
+      "file_name": "images/sample_24.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 25,
+      "file_name": "images/sample_25.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 26,
+      "file_name": "images/sample_26.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 27,
+      "file_name": "images/sample_27.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 28,
+      "file_name": "images/sample_28.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 29,
+      "file_name": "images/sample_29.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 30,
+      "file_name": "images/sample_30.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 31,
+      "file_name": "images/sample_31.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    },
+    {
+      "id": 32,
+      "file_name": "images/sample_32.jpg",
+      "width": 960,
+      "height": 540,
+      "split": "preview"
+    }
+  ],
+  "annotations": [
+    {
+      "id": 1,
+      "image_id": 1,
+      "category_id": 0,
+      "bbox": [
+        73.99968000000001,
+        12.000149999999989,
+        598.99968,
+        522.00018
+      ],
+      "area": 312677.9407799424,
+      "iscrowd": 0
+    },
+    {
+      "id": 2,
+      "image_id": 2,
+      "category_id": 0,
+      "bbox": [
+        221.99952,
+        169.99983,
+        556.00032,
+        346.00014
+      ],
+      "area": 192376.1885600448,
+      "iscrowd": 0
+    },
+    {
+      "id": 3,
+      "image_id": 3,
+      "category_id": 1,
+      "bbox": [
+        180.99983999999998,
+        103.99968,
+        400.00032,
+        273.00024
+      ],
+      "area": 109200.1833600768,
+      "iscrowd": 0
+    },
+    {
+      "id": 4,
+      "image_id": 4,
+      "category_id": 1,
+      "bbox": [
+        269.00064000000003,
+        197.0001,
+        280.99968,
+        325.00008
+      ],
+      "area": 91324.91847997441,
+      "iscrowd": 0
+    },
+    {
+      "id": 5,
+      "image_id": 5,
+      "category_id": 2,
+      "bbox": [
+        385.99967999999996,
+        155.99979,
+        312.0,
+        306.00018
+      ],
+      "area": 95472.05616000001,
+      "iscrowd": 0
+    },
+    {
+      "id": 6,
+      "image_id": 6,
+      "category_id": 2,
+      "bbox": [
+        343.00031999999993,
+        118.99980000000001,
+        286.99968,
+        245.00016
+      ],
+      "area": 70314.9675199488,
+      "iscrowd": 0
+    },
+    {
+      "id": 7,
+      "image_id": 7,
+      "category_id": 3,
+      "bbox": [
+        0.9993599999999603,
+        1.000080000000011,
+        793.0003200000001,
+        536.99976
+      ],
+      "area": 425840.9815199233,
+      "iscrowd": 0
+    },
+    {
+      "id": 8,
+      "image_id": 8,
+      "category_id": 3,
+      "bbox": [
+        127.00032000000002,
+        20.00025,
+        832.99968,
+        475.99974
+      ],
+      "area": 396507.6311000832,
+      "iscrowd": 0
+    },
+    {
+      "id": 9,
+      "image_id": 9,
+      "category_id": 4,
+      "bbox": [
+        458.99951999999996,
+        172.99980000000002,
+        214.00032000000002,
+        281.99987999999996
+      ],
+      "area": 60348.0645599616,
+      "iscrowd": 0
+    },
+    {
+      "id": 10,
+      "image_id": 10,
+      "category_id": 4,
+      "bbox": [
+        418.99968,
+        95.00031,
+        178.99968,
+        328.99986
+      ],
+      "area": 58890.86966004481,
+      "iscrowd": 0
+    },
+    {
+      "id": 11,
+      "image_id": 11,
+      "category_id": 5,
+      "bbox": [
+        197.99951999999996,
+        23.000219999999967,
+        525.0,
+        496.9998
+      ],
+      "area": 260924.895,
+      "iscrowd": 0
+    },
+    {
+      "id": 12,
+      "image_id": 12,
+      "category_id": 5,
+      "bbox": [
+        285.99983999999995,
+        3.000239999999973,
+        441.0,
+        536.99976
+      ],
+      "area": 236816.89416000003,
+      "iscrowd": 0
+    },
+    {
+      "id": 13,
+      "image_id": 13,
+      "category_id": 6,
+      "bbox": [
+        209.00016000000002,
+        23.000220000000027,
+        496.00032,
+        509.99976
+      ],
+      "area": 252960.04415992319,
+      "iscrowd": 0
+    },
+    {
+      "id": 14,
+      "image_id": 14,
+      "category_id": 6,
+      "bbox": [
+        95.00016000000001,
+        173.99988000000005,
+        751.9996799999999,
+        313.0002
+      ],
+      "area": 235376.05023993598,
+      "iscrowd": 0
+    },
+    {
+      "id": 15,
+      "image_id": 15,
+      "category_id": 7,
+      "bbox": [
+        327.00048000000004,
+        113.99994,
+        271.99968,
+        312.00012
+      ],
+      "area": 84863.93279996159,
+      "iscrowd": 0
+    },
+    {
+      "id": 16,
+      "image_id": 16,
+      "category_id": 7,
+      "bbox": [
+        351.00048000000004,
+        163.99989000000002,
+        247.99967999999998,
+        211.00014000000002
+      ],
+      "area": 52327.9671999552,
+      "iscrowd": 0
+    },
+    {
+      "id": 17,
+      "image_id": 17,
+      "category_id": 8,
+      "bbox": [
+        241.99968,
+        14.999850000000006,
+        624.0,
+        518.99994
+      ],
+      "area": 323855.96256,
+      "iscrowd": 0
+    },
+    {
+      "id": 18,
+      "image_id": 18,
+      "category_id": 8,
+      "bbox": [
+        6.999840000000006,
+        87.00020999999998,
+        706.00032,
+        452.99979
+      ],
+      "area": 319817.9966999328,
+      "iscrowd": 0
+    },
+    {
+      "id": 19,
+      "image_id": 19,
+      "category_id": 9,
+      "bbox": [
+        125.00016000000001,
+        7.999830000000005,
+        778.0003200000001,
+        505.99998
+      ],
+      "area": 393668.14635999367,
+      "iscrowd": 0
+    },
+    {
+      "id": 20,
+      "image_id": 20,
+      "category_id": 9,
+      "bbox": [
+        93.00000000000004,
+        23.000219999999995,
+        778.99968,
+        459.0
+      ],
+      "area": 357560.85312,
+      "iscrowd": 0
+    },
+    {
+      "id": 21,
+      "image_id": 21,
+      "category_id": 10,
+      "bbox": [
+        76.00032000000004,
+        3.000239999999973,
+        790.99968,
+        536.99976
+      ],
+      "area": 424766.63832007686,
+      "iscrowd": 0
+    },
+    {
+      "id": 22,
+      "image_id": 22,
+      "category_id": 10,
+      "bbox": [
+        67.99967999999998,
+        0.9998099999999732,
+        763.0003200000001,
+        532.99998
+      ],
+      "area": 406679.1552999937,
+      "iscrowd": 0
+    },
+    {
+      "id": 23,
+      "image_id": 23,
+      "category_id": 11,
+      "bbox": [
+        372.99984,
+        167.00013,
+        382.00032000000004,
+        185.00021999999998
+      ],
+      "area": 70670.1432400704,
+      "iscrowd": 0
+    },
+    {
+      "id": 24,
+      "image_id": 24,
+      "category_id": 11,
+      "bbox": [
+        382.00032,
+        260.00028,
+        138.0,
+        212.99976
+      ],
+      "area": 29393.96688,
+      "iscrowd": 0
+    },
+    {
+      "id": 25,
+      "image_id": 25,
+      "category_id": 12,
+      "bbox": [
+        50.00016000000001,
+        22.999949999999988,
+        799.99968,
+        516.99978
+      ],
+      "area": 413599.6585600704,
+      "iscrowd": 0
+    },
+    {
+      "id": 26,
+      "image_id": 26,
+      "category_id": 12,
+      "bbox": [
+        122.00016000000002,
+        4.000050000000036,
+        601.9996799999999,
+        535.99995
+      ],
+      "area": 322671.79838001594,
+      "iscrowd": 0
+    },
+    {
+      "id": 27,
+      "image_id": 27,
+      "category_id": 13,
+      "bbox": [
+        3.999360000000003,
+        1.000079999999981,
+        769.00032,
+        538.99992
+      ],
+      "area": 414491.11095997435,
+      "iscrowd": 0
+    },
+    {
+      "id": 28,
+      "image_id": 28,
+      "category_id": 13,
+      "bbox": [
+        228.99984,
+        56.00016000000001,
+        517.99968,
+        483.99984
+      ],
+      "area": 250711.7622400512,
+      "iscrowd": 0
+    },
+    {
+      "id": 29,
+      "image_id": 29,
+      "category_id": 14,
+      "bbox": [
+        176.00016000000005,
+        38.00033999999998,
+        627.0,
+        482.99976000000004
+      ],
+      "area": 302840.84952000005,
+      "iscrowd": 0
+    },
+    {
+      "id": 30,
+      "image_id": 30,
+      "category_id": 14,
+      "bbox": [
+        313.99967999999996,
+        188.99973,
+        493.00032000000004,
+        279.00018
+      ],
+      "area": 137547.17802005762,
+      "iscrowd": 0
+    },
+    {
+      "id": 31,
+      "image_id": 31,
+      "category_id": 15,
+      "bbox": [
+        317.00016,
+        93.99996000000003,
+        298.00032,
+        378.0
+      ],
+      "area": 112644.12096,
+      "iscrowd": 0
+    },
+    {
+      "id": 32,
+      "image_id": 32,
+      "category_id": 15,
+      "bbox": [
+        363.00048,
+        120.99996000000003,
+        285.0,
+        324.0
+      ],
+      "area": 92340.0,
+      "iscrowd": 0
+    }
+  ]
+}

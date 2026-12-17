@@ -1,0 +1,16 @@
+BS_Fibres
+CH_oilpipeline
+DH_Needlesofcalciumoxalate
+DS_ConjoinedLactiferousDuct
+GZ_squareshapedsclereid
+JHP_branchedsclereid
+HQ_Phloemfibres
+JBX_acicularcal
+QL_rounde
+QM_calcium
+SFC_fragmen
+SG_prismaticcal
+SW_stellatehair
+TBC_rounded
+TBC_seta
+TR_conch
